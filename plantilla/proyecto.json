@@ -1,0 +1,30 @@
+{
+  "salida": "prueba.mp4",
+  "musica": null,
+  "voz": null,
+  "barrido": null,
+  "planos": [
+    {
+      "archivo": "../trabajo/Originales/HOVER_20261230_1798688200839.mp4",
+      "inicio": 0.3,
+      "duracion": 2.5,
+      "velocidad": 1.2,
+      "rampa": 0.45,
+      "ambiente": "dron",
+      "texto": "Naples",
+      "apoyo": "Golden Gate Estates",
+      "color": "blanco"
+    },
+    {
+      "archivo": "../trabajo/Originales/CAM_20261230152455_0423_D.MP4",
+      "inicio": 0.1,
+      "duracion": 2.8,
+      "velocidad": 1,
+      "rampa": 0.3,
+      "ambiente": "interior",
+      "texto": "cocina",
+      "apoyo": "Conoce la",
+      "color": "azul"
+    }
+  ]
+}

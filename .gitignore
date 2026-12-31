@@ -1,6 +1,9 @@
-*
-!*.md
-!Espanol_V4.srt
-!SHA256SUMS
-!.gitignore
-!.gitattributes
+trabajo/
+__pycache__/
+.venv/
+*.mp4
+*.MP4
+*.wav
+*.onnx
+.env
+*.dat

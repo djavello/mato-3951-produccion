@@ -13,7 +13,7 @@
 
 ## Mapa de producción local
 
-La raíz de producción es `D:\Mayo3951`. Los programas esperan rutas locales y leen archivos relativos desde su directorio de trabajo. El repositorio por sí solo permite consultar las decisiones de montaje. Para regenerar video se necesita el entorno local completo.
+La raíz de producción es `D:\Mayo3951`. Los programas esperan rutas locales y leen archivos relativos desde su directorio de trabajo. Para crear videos nuevos sin el entorno histórico, usa la [plantilla](plantilla/README.md). Las rutas siguientes describen el equipo original. Para regenerar video se necesita el entorno local completo.
 
 | Ubicación dentro de la raíz | Contenido o dependencia |
 |---|---|
